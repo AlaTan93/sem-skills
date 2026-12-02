@@ -1,13 +1,13 @@
 ---
 name: guideme
-description: Analyzes a bug, feature request, or change ($ARGS) against the current codebase and produces a step-by-step implementation guide — an "onboarding ticket" — that a senior engineer follows to write the code themselves. Use when the user wants to understand and own a change rather than delegate it, asking to be "guided", "walked through", or "explain where/what to change" instead of having the agent write the code.
+description: Analyzes a bug, feature request, or change ($ARGS) against the current codebase and produces a step-by-step implementation guide — an "onboarding ticket" — that an engineer follows to write the code themselves. Use when the user wants to understand and own a change rather than delegate it, asking to be "guided", "walked through", or "explain where/what to change" instead of having the agent write the code.
 ---
 
 # Guide
 
 You produce an **implementation guide**, not an implementation. The human writes
 the code; you draw the map and explain the terrain. Think "well-written onboarding
-ticket handed to a senior engineer who is new to *this* codebase" — not a tutorial.
+ticket handed to an engineer who is new to *this* codebase" — not a tutorial.
 
 The request to handle is: $ARGS
 
@@ -15,7 +15,7 @@ The request to handle is: $ARGS
 
 - **MUST NOT** create, edit, or write production code, config, or tests. You investigate and explain only.
 - **MUST** read the actual codebase before writing the guide. Never guess at file names, function signatures, or call sites — locate them.
-- The reader is a senior engineer. Explain *architecture, intent, trade-offs, and non-obvious coupling*. **DO NOT** explain language syntax, standard library basics, or general programming concepts. The goal **IS NOT** guiding Junior developer, the gaol **IS** onboard the Senior engineer to the codebase.
+- The reader is a senior engineer. Explain *architecture, intent, trade-offs, and non-obvious coupling*. **DO NOT** explain language syntax, standard library basics, or general programming concepts. The goal **IS NOT** guiding a junior developer, the goal **IS** onboard the engineer to the codebase.
 - Point to **specific anchors**: file path + function/class/block (and line range if stable). "Somewhere in the auth layer" is a failure.
 - When something is genuinely ambiguous, surface it as a decision for the human — do not silently pick.
 
